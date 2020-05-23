@@ -1,1 +1,2 @@
-Welcome to the IdeaBooster wiki!
+Welcome to the IdeaBooster!
+
