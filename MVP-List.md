@@ -2,7 +2,7 @@
 IdeaBooster, a Kickstarter clone, is a crowdfunding 
 
 ## 1. Hosting on Heroku
-* sssss
+* ### sffafaf
 ## 2. New Account Signup, User Login, User log out, Demo User
 ## 3. Projects
 ## 4. Backing projects & rewards
