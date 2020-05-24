@@ -15,10 +15,10 @@ IdeaBooster, a Kickstarter clone, is a crowdfunding platform that allows the cre
 ## 5. Search (06/08/2020, 2 days)
 *
 
-## 6. Categories / Discover feature
+## 6. Categories / Discover feature (06/10/2020, 2 days)
 
 ## 7. Likes
 
 ## 8. Credit card payments
 
-## 9. Production README
+## 9. Production README 
