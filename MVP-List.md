@@ -17,19 +17,20 @@ IdeaBooster, a Kickstarter clone, is a crowdfunding platform that allows the cre
 * List each project but only the title, adjusted picture, creator name are displayed on the home page
 * Modify the layout of the site home page for existing projects
 * All users are able to view details of a project by clicking its title or picture from the home page
-* A user can view the created projects list from the profile page
+* A user can view his/her created projects list from the profile page
 
 ## 4. Backing projects & rewards (06/06/2020, 2 days)
 * Users (creators) are able to add rewards to their projects including titles, pledge amounts, descriptions, estimated delivery dates, reward items, quantities, shipping options, quantity & time limit
 * Add the 'back' function to each project details page, display the sum of pledge amount, number of backers and the back button
-* Link the project pledge options to the back page
-* A logged-in user is able to back an existing project by selecting pledge options, then direct this user to the payment page, create a fake credit card payment here as demo
-* A user can view the backing projects list from the profile page
+* Link the project pledge options to the details Back page
+* A logged-in user is able to back an existing project by selecting pledge options, then direct this user to the payment page, create a fake credit card payment here as demo save, update the sum of pledge amount, number of backers
+* A user can view his/her backing projects list from the profile page
 
-## 5. Search (06/08/2020, 2 days)
-* 
+## 5. Search (06/08/2020, 1 day)
+* Users can search for projects by partial title keyword
+* Users can filter projects by selecting the category, location sort by the pledge amount, ending date, etc
 
-## 6. Categories / Discover feature (06/10/2020, 2 days)
+## 6. Categories / Discover feature (06/9/2020, 2 days)
 
 ## 7. Likes
 
