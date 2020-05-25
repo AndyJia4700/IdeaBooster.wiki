@@ -91,17 +91,22 @@
 | column name | data type |details |
 | ------ | --------- | --------- | 
 | id | integer  | not null, primary key|
-| user_id | integer  | not null, indexed, foreign key|
+| liker_id | integer  | not null, indexed, foreign key|
 | project_id | integer  | not null, indexed, foreign key|
 | created_at | datetime  | not null|
 | updated_at | datetime  | not null|
+* index on liker_id, unique: true
+* index on project_id, unique: true
+* liker_id reference users
+* project_id reference projects
 
 
 ## Payments (Bonus skip for now)
 | column name | data type |details |
 | ------ | --------- | --------- | 
 | id | integer  | not null, primary key|
-| backing_id | integer  | not null, indexed, foreign key|
+| backer_id | integer  | not null, indexed, foreign key|
+| reward_id | integer  | not null, indexed, foreign key|
 | payment | integer  | not null|
 | card_number | integer  | not null, indexed unique|
 | card_holder | string  | not null, indexed unique|
@@ -111,5 +116,10 @@
 | save_cc_info | boolean  | not null|
 | created_at | datetime  | not null|
 | updated_at | datetime  | not null|
+* index on backer_id, unique: true
+* index on reward_id, unique: true
+* backer_id reference users
+* reward_id reference rewards
+
 
 
