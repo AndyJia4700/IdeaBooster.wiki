@@ -1,5 +1,5 @@
 ## Details 
-IdeaBooster, a Kickstarter clone, is a crowdfunding platform
+IdeaBooster, a Kickstarter clone
 
 ## 1. Hosting on Heroku (06/01/2020, 1 day)
 
