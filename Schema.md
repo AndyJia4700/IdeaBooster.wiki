@@ -21,7 +21,7 @@
 | title | string  | not null|
 | subtitle | text  | not null|
 | category_id | integer  | not null, indexed, foreign key|
-| location_id | integer  | not null|
+| location_id | integer  | not null, indexed, foreign key|
 | picture_url | string  | not null|
 | video_url | string  | optional |
 | funding_goal | integer  | not null|
@@ -30,7 +30,9 @@
 | created_at | datetime  | not null|
 | updated_at | datetime  | not null|
 * index on title, unique: ture
+* index on creator_id, unique: ture
 * index on category_id, unique: ture
+* index on location_id, unique: ture
 * creator_id references users
 * category_id references categories
 * location_id references locations
