@@ -21,7 +21,7 @@ display function button for 'basic' & 'reward'
 * Users (creators) are able to delete their own projects 
 (url: projects/user_id/project_id/new)
 
-* Users (creators) are able to edit basic information of their own projects including titles, subtitles, categories, locations, picture URL or video URL, funding goals, launch dates, and durations 
+* Users (creators) are able to edit basic information of their own projects including titles, subtitles, categories, locations, picture URL or video URL(able to upload picture or video), funding goals, launch dates, and durations 
 (url: projects/user_id/project_id/edit/basic)
 
 * Users (creators) are able to preview the project details page while editing it 
