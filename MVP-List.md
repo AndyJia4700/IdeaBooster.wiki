@@ -55,7 +55,7 @@ update the sum of pledge amount, number of backers from the project details page
 * Modify the layout of the details 'back' page
 
 ## 5. Categories / Discover feature (06/8/2020, 1.5 days)
-* The top pledged projects from each category will be published on the homepage (maybe...)
+* The top pledged projects from each category will be published on the homepage, or show projects randomly (maybe...)
 * Display all projects to the discover page so that users can search them
 * Users are able to select the categories on the homepage checking all projects from the certain category 
 (url: category_id/project_id)
