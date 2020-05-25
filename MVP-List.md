@@ -9,7 +9,7 @@ IdeaBooster, a Kickstarter clone, is a crowdfunding platform that allows the cre
 * Logged-in users can view their own profiles including created projects or backed projects
 * Display IdeaBooster icon on the top of the page, direct to the homepage after clicking it
 
-## 3. Projects (06/04/2020, 2 days)
+## 3. Projects basics (06/04/2020, 2 days)
 * Users can view all existing projects from the homepage without logging in
 
 * Users are able to start a project from the homepage then select a category, create a subtitle, select a location, finally verifying age, location, gov ID, and credit card validation. However, only registered users are allowed to save their projects, will direct the user to login page if not logged in, then continue 
@@ -36,7 +36,7 @@ display function button for 'basic' & 'reward'
 * All users are able to view details of a project by clicking its title or picture from the homepage
 * A user (creator) can view his/her created projects list from the profile page
 
-## 4. Backing projects & rewards (06/06/2020, 2 days)
+## 4. Project rewards, Backings (06/06/2020, 2 days)
 * Users (creators) are able to add rewards to their projects including titles, pledge amounts, descriptions, estimated delivery dates, reward items, quantities, shipping options, quantity & time limit
 (url: projects/user_id/project_id/edit/reward)
 * Users (creators) can edit, duplicate or delete their rewards (url: projects/user_id/project_id/edit/reward)
@@ -53,15 +53,20 @@ update the sum of pledge amount, number of backers from the project details page
 * A user can view his/her own backing projects list from the profile page
 * Modify the layout of the details 'back' page
 
-## 5. Search (06/08/2020, 1 day)
+## 5. Categories / Discover feature (06/8/2020, 2 days)
+* All users are able to select the category on the homepage then check all projects from the certain category 
+(url: categories/project_id)
+* 
+
+## 6. Search (06/10/2020, 1 day)
 * All users can search for projects by inputting partial title keyword from the homepage, then direct users to discover page (url: discover/search)
+* Users can view filtered projects without refreshing current page (Ajax) 
 * Users can filter projects by selecting the category, location then select a sort method such as the pledge amount, most backed, most funded, ending date, etc
 * Users can choose the optional filters, at the same time updating all filters on the search menu with a delete function for each filter
 
-## 6. Categories / Discover feature (06/9/2020, 2 days)
 
-## 7. Likes
+## 7. Likes (skip)
 
-## 8. Credit card payments
+## 8. Credit card payments (skip)
 
-## 9. Production README 
+## 9. Production README (06/11/2020, 0.5 days)
