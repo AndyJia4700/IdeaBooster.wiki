@@ -50,12 +50,13 @@ then direct this user to the payment page, create a fake credit card payment her
 (url: projects/project_id/pledge/payment) 
 update the sum of pledge amount, number of backers from the project details page
 
-* A user can view his/her backing projects list from the profile page
-* Modify the layout of the details back page
+* A user can view his/her own backing projects list from the profile page
+* Modify the layout of the details 'back' page
 
 ## 5. Search (06/08/2020, 1 day)
-* Users can search for projects by partial title keyword
-* Users can filter projects by selecting the category, location sort by the pledge amount, ending date, etc
+* All users can search for projects by inputting partial title keyword from the homepage, then direct users to discover page (url: discover/search)
+* Users can filter projects by selecting the category, location then select a sort method such as the pledge amount, most backed, most funded, ending date, etc
+* Users can choose the optional filters, at the same time updating all filters on the search menu with a delete function for each filter
 
 ## 6. Categories / Discover feature (06/9/2020, 2 days)
 
