@@ -6,7 +6,7 @@ IdeaBooster, a Kickstarter clone, is a crowdfunding platform
 ## 2. New account signup, User login, User log out, Demo user login (06/02/2020, 2 days)
 * Users can sign up, log in, log out
 * Users can sign in as Demo User to try this site
-* Logged-in users can view their own profiles including created projects or backed projects
+* Logged-in users can view their own created projects or backed projects from the profile page
 * Display IdeaBooster icon on the top of the page, direct to the homepage after clicking it
 
 ## 3. Projects basics (06/04/2020, 2 days)
