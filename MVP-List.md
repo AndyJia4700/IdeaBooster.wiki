@@ -7,18 +7,21 @@ IdeaBooster, a Kickstarter clone, is a crowdfunding platform that allows the cre
 * Users can sign up, log in, log out
 * Users can sign in as Demo User to try this site
 * Logged-in users can view their own profiles including created projects or backed projects
+* Display IdeaBooster icon on the top of the page, direct to the homepage after clicking it
 
 ## 3. Projects (06/04/2020, 2 days)
-* Users can view all existing projects from the home page without logging in
-* Users are able to start a project from the home page then select a category, create a subtitle, select a location, finally verifying age, location, gov ID, and credit card validation. However, only registered users are allowed to save their projects (url: projects/user_id/project_id/build)
-* Users are able to edit basic information of their own projects including titles, subtitles, categories, locations, picture URL or video URL, funding goals, launch dates, and durations (url: projects/user_id/project_id/edit/basic)
+* Users can view all existing projects from the homepage without logging in
+
+* Users are able to start a project from the homepage then select a category, create a subtitle, select a location, finally verifying age, location, gov ID, and credit card validation. However, only registered users are allowed to save their projects (url: projects/user_id/project_id/build)
 * Users are able to delete their own projects (url: projects/user_id/project_id/build)
-* Users are able to preview the project details page
+
+* Users are able to edit basic information of their own projects including titles, subtitles, categories, locations, picture URL or video URL, funding goals, launch dates, and durations (url: projects/user_id/project_id/edit/basic)
+* Users are able to preview the project details page (url: projects/user_id/project_id/edit/preview)
 * Display individual project details then modify the layout of the project
 
-* List each project but only the title, adjusted picture, creator name are displayed on the home page
-* Modify the layout of the site home page for existing projects
-* All users are able to view details of a project by clicking its title or picture from the home page
+* List each project but only the title, adjusted picture, creator name are displayed on the homepage (url: projects/project_id/view)
+* Modify the layout of the site home page for existing projects 
+* All users are able to view details of a project by clicking its title or picture from the homepage
 * A user can view his/her created projects list from the profile page
 
 ## 4. Backing projects & rewards (06/06/2020, 2 days)
