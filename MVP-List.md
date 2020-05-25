@@ -7,9 +7,10 @@ IdeaBooster, a Kickstarter clone
 * Users can sign up, log in, log out
 * Users can sign in as Demo User to try this site
 * Logged-in users can view their own created projects or backed projects from the profile page (template)
-* Display IdeaBooster icon on the top of the page, direct to the homepage after clicking it
+(url: projects/user_id/index)
 
 ## 3. Projects basics (06/04/2020, 2.5 days)
+* Display IdeaBooster icon on the top of the page, direct to the homepage after clicking it
 * Users can view all existing projects from the homepage without logging in
 
 * Users are able to start a project from the homepage then select a category, create a subtitle, select a location, finally verifying age, location, gov ID, and credit card validation. However, only registered users are allowed to save their projects, will direct the user to login page if not logged in, then continue 
