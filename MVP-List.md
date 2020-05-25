@@ -1,4 +1,4 @@
-# MVP Details List 
+## Details 
 IdeaBooster, a Kickstarter clone, is a crowdfunding platform
 
 ## 1. Hosting on Heroku (06/01/2020, 1 day)
