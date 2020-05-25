@@ -12,24 +12,44 @@ IdeaBooster, a Kickstarter clone, is a crowdfunding platform that allows the cre
 ## 3. Projects (06/04/2020, 2 days)
 * Users can view all existing projects from the homepage without logging in
 
-* Users are able to start a project from the homepage then select a category, create a subtitle, select a location, finally verifying age, location, gov ID, and credit card validation. However, only registered users are allowed to save their projects (url: projects/user_id/project_id/build)
-* Users are able to delete their own projects (url: projects/user_id/project_id/build)
+* Users are able to start a project from the homepage then select a category, create a subtitle, select a location, finally verifying age, location, gov ID, and credit card validation. However, only registered users are allowed to save their projects, will direct the user to login page if not logged in, then continue 
+(before login url: projects/project_id/new), 
+display function button for 'basic' & 'reward'
+(after login url: projects/user_id/project_id/new)
 
-* Users are able to edit basic information of their own projects including titles, subtitles, categories, locations, picture URL or video URL, funding goals, launch dates, and durations (url: projects/user_id/project_id/edit/basic)
-* Users are able to preview the project details page (url: projects/user_id/project_id/edit/preview)
-* Display individual project details then modify the layout of the project
+* Users (creators) are able to delete their own projects 
+(url: projects/user_id/project_id/new)
 
-* List each project but only the title, adjusted picture, creator name are displayed on the homepage (url: projects/project_id/view)
+* Users (creators) are able to edit basic information of their own projects including titles, subtitles, categories, locations, picture URL or video URL, funding goals, launch dates, and durations 
+(url: projects/user_id/project_id/edit/basic)
+
+* Users (creators) are able to preview the project details page while editing it 
+(url: projects/user_id/project_id/edit/preview)
+
+* Publish the individual project details page as same as the project preview version, then modify the layout of the details page 
+(url: projects/project_id/view)
+
+* List all projects to the homepage, but only display the title, adjusted size picture, and creator name 
+(url: projects/project_id/view)
+
 * Modify the layout of the site home page for existing projects 
 * All users are able to view details of a project by clicking its title or picture from the homepage
-* A user can view his/her created projects list from the profile page
+* A user (creator) can view his/her created projects list from the profile page
 
 ## 4. Backing projects & rewards (06/06/2020, 2 days)
 * Users (creators) are able to add rewards to their projects including titles, pledge amounts, descriptions, estimated delivery dates, reward items, quantities, shipping options, quantity & time limit
-* Add the 'back' function to each project details page, display the sum of pledge amount, number of backers and the back button
-* Link the project reward information to the 'back' page but only includes the pledge amounts,
+(url: projects/user_id/project_id/edit/reward)
+* Users (creators) can edit, duplicate or delete their rewards (url: projects/user_id/project_id/edit/reward)
 
-* A logged-in user is able to back an existing project by selecting pledge options, then direct this user to the payment page, create a fake credit card payment here as a demo save, update the sum of pledge amount, number of backers
+* Add the 'back' function to each project details page, display the sum of pledge amount, number of backers and the back button (url: projects/project_id/view)
+* Link the project reward information to the 'back' page, display all pledge options
+
+* A logged-in user is able to back an existing project by selecting pledge options, 
+(url: projects/project_id/pledge)
+then direct this user to the payment page, create a fake credit card payment here as a demo save, 
+(url: projects/project_id/pledge/payment) 
+update the sum of pledge amount, number of backers from the project details page
+
 * A user can view his/her backing projects list from the profile page
 * Modify the layout of the details back page
 
