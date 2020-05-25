@@ -1,5 +1,5 @@
 # MVP Details List 
-IdeaBooster, a Kickstarter clone, is a crowdfunding platform that allows the creator 
+IdeaBooster, a Kickstarter clone, is a crowdfunding platform
 
 ## 1. Hosting on Heroku (06/01/2020, 1 day)
 
@@ -53,17 +53,18 @@ update the sum of pledge amount, number of backers from the project details page
 * A user can view his/her own backing projects list from the profile page
 * Modify the layout of the details 'back' page
 
-## 5. Categories / Discover feature (06/8/2020, 2 days)
-* All users are able to select the category on the homepage then check all projects from the certain category 
-(url: categories/project_id)
-* 
+## 5. Categories / Discover feature (06/8/2020, 1.5 days)
+* The top pledged projects from each category will be published on the homepage (not sure this one)
+* Users are able to select the categories on the homepage checking all projects from the certain category 
+(url: category_id/project_id)
+* Users can click the explore then select default filter from the homepage then direct to discover page
+(url: discover/)
 
-## 6. Search (06/10/2020, 1 day)
-* All users can search for projects by inputting partial title keyword from the homepage, then direct users to discover page (url: discover/search)
+## 6. Search (06/10/2020, 1.5 day)
+* Users can search for projects by inputting partial title keyword from the homepage, then direct users to discover page (url: discover/category_id='?'& xxx_id='?'&...)
 * Users can view filtered projects without refreshing current page (Ajax) 
 * Users can filter projects by selecting the category, location then select a sort method such as the pledge amount, most backed, most funded, ending date, etc
 * Users can choose the optional filters, at the same time updating all filters on the search menu with a delete function for each filter
-
 
 ## 7. Likes (skip)
 
