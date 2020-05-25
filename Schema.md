@@ -21,14 +21,19 @@
 | title | string  | not null|
 | subtitle | text  | not null|
 | category_id | integer  | not null, indexed, foreign key|
-| location | string  | not null|
+| location_id | integer  | not null|
 | picture_url | string  | not null|
 | video_url | string  | optional |
 | funding_goal | integer  | not null|
 | launch_date | date  | optional |
 | duration | date  | not null|
+| created_at | datetime  | not null|
+| updated_at | datetime  | not null|
 * index on title, unique: ture
 * index on category_id, unique: ture
+* creator_id references users
+* category_id references categories
+* location_id references locations
 
 ## Rewards
 | column name  | data type |details |
@@ -42,27 +47,45 @@
 | shipping_option | string  | not null|
 | reward_quantity | integer  | not null|
 | time_limit | date  | not null|
+| created_at | datetime  | not null|
+| updated_at | datetime  | not null|
+* project_id references projects
+* index on [:project_id, :project], unique: ture
 
-## Backings
+## Backs
 | column name | data type |details |
 | ------ | --------- | --------- | 
 | id | integer  | not null, primary key|
 | backer_id | integer  | not null, indexed, foreign key|
-| back_project_id | integer  | not null, indexed, foreign key|
+| reward_id | integer  | not null, indexed, foreign key|
 | pledge_back_amount | integer  | not null|
+| created_at | datetime  | not null|
+| updated_at | datetime  | not null|
+* index on backer_id, unique: true
+* index on reward_id, unique: true
+* backer_id reference users
+* reward_id reference rewards
 
-## Searchs
-| column name | data type |details |
+## Categories
+| column name  | data type |details |
 | ------ | --------- | --------- | 
 | id | integer  | not null, primary key|
-| name_search | text  | not null|
-| category_search_id | integer  | optional, indexed, foreign key|
-| location_search_id | integer  | optional, indexed, foreign key|
-| launch_date_search_id | integer  | optional, indexed, foreign key|
-| project_search_id | integer  | optional, indexed, foreign key|
+| category_name | string  | not null, indexed unique|
+| created_at | datetime  | not null|
+| updated_at | datetime  | not null|
+* index on category_name, unique: ture
+
+## Locations
+| column name  | data type |details |
+| ------ | --------- | --------- | 
+| id | integer  | not null, primary key|
+| location | string  | not null, indexed unique|
+| created_at | datetime  | not null|
+| updated_at | datetime  | not null|
+* index on location, unique: ture
 
 
-## Likes
+## Likes (Bonus skip for now)
 | column name | data type |details |
 | ------ | --------- | --------- | 
 | id | integer  | not null, primary key|
@@ -72,7 +95,7 @@
 | updated_at | datetime  | not null|
 
 
-## Credit card payments
+## Payments (Bonus skip for now)
 | column name | data type |details |
 | ------ | --------- | --------- | 
 | id | integer  | not null, primary key|
@@ -84,5 +107,7 @@
 | cvc | integer  | not null|
 | zip | integer  | not null|
 | save_cc_info | boolean  | not null|
+| created_at | datetime  | not null|
+| updated_at | datetime  | not null|
 
 
