@@ -44,7 +44,7 @@ display function button for 'basic' & 'reward'
 ## 4. Project rewards, Backings (06/06/2020, 2 days)
 * Users (creators) are able to add rewards to their projects (one reward for each project for now) including titles, pledge amounts, descriptions, estimated delivery dates, reward items, quantities, shipping options, quantity & time limit
 (url: projects/user_id/project_id/reward_id/new)
-* Users (creators) can edit or delete their rewards without rendering current page(url: projects/user_id/project_id/reward_id/edit)
+* Users (creators) can edit or delete their rewards on the same page(url: projects/user_id/project_id/reward_id/edit)
 
 * Add the 'back' function to each project details page, display the sum of pledge amount, number of backers and the back button (url: projects/project_id/view)
 * Link the project reward information to the 'back' page, display all pledge options
