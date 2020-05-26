@@ -22,11 +22,9 @@
 | subtitle | text  | not null|
 | category_id | integer  | not null, indexed, foreign key|
 | location_id | integer  | not null, indexed, foreign key|
-| picture_url | string  | not null|
-| video_url | string  | optional |
 | funding_goal | integer  | not null|
 | launch_date | date  | optional |
-| duration | date  | not null|
+| end_date | date  | not null|
 | created_at | datetime  | not null|
 | updated_at | datetime  | not null|
 * index on title, unique: ture
