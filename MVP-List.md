@@ -1,5 +1,6 @@
 ## Details 
 IdeaBooster, a Kickstarter clone
+PS:(following URLs are just the possible routes plan )
 
 ## 1. Hosting on Heroku (06/01/2020, 1 day)
 
