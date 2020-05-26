@@ -25,7 +25,7 @@ display function button for 'basic' & 'reward'
 * Users (creators) are able to delete their own projects 
 (url: projects/user_id/project_id/new)
 
-* Users (creators) are able to edit basic information of their own projects including titles, subtitles, categories, locations, picture URL or video URL(able to upload picture or video), funding goals, launch dates, and durations 
+* Users (creators) are able to edit basic information of their own projects including titles, subtitles, categories, locations, able to upload picture or video, funding goals, launch dates, and durations 
 (url: projects/user_id/project_id/edit/basic)
 
 * Users (creators) are able to preview the project details page while editing it 
@@ -49,7 +49,7 @@ display function button for 'basic' & 'reward'
 * Add the 'back' function to each project details page, display the sum of pledge amount, number of backers and the back button (url: projects/project_id/view)
 * Link the project reward information to the 'back' page, display all pledge options
 
-* A logged-in user is able to back an existing project by selecting pledge options, 
+* A logged-in user is able to back an existing project by selecting pledge options(will only do one option for now as a demo function), 
 (url: projects/project_id/pledge)
 then direct this user to the payment page, create a fake credit card payment here as a demo save, 
 (url: projects/project_id/pledge/payment) 
