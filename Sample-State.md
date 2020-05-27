@@ -19,7 +19,7 @@ Sample State below
                 email: 'bob@gmail.com'
             }
 
-        }
+        },
 
         projects: {
             1: {
@@ -45,7 +45,7 @@ Sample State below
                 launch_date: 07/01/2022, //(optional could be null)
                 end_date: 06/01/2022
             }
-        }
+        },
 
         rewards: {
             1: {
@@ -59,7 +59,7 @@ Sample State below
                 reward_quantity: 100,
                 time_limit: 04/01/2022
             }
-        }
+        },
 
         backs: {
             1: {
@@ -68,7 +68,7 @@ Sample State below
                 reward_id: 1,
                 pledge_back_amount: 500
             }
-        }
+        },
 
         categories: {
 
@@ -76,26 +76,28 @@ Sample State below
                 id: 3,
                 category_name: 'Design & Tech'
             }
-        }
+        },
 
         locations: {
             1: {
                 id: 1,
                 location: 'New York'
             }
-        }
+        },
+    },
 
-        ui: {
+
+
+    ui: {
             loading: true/false
-        }
+    },
 
-        errors: {
+    errors: {
             login: ['Incorrect username/password combination'],
-        }
+    },
 
-        session: {
+    session: {
             current_user_id: 1
-        }
     }
 }
 
