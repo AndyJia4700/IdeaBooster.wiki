@@ -1,47 +1,98 @@
+Sample Satate below
+
+***
+
 {
-  entities: {
-    chirps: {
-      1: {
-        id: 1,
-        body: "bluebirds like blueberries",
-        authorId: 11,
-        likerIds: [11,25],
-      },
-      2: {
-        id: 2,
-        body: "bluebirds also like blue potatoes",
-        authorId: 25,
-        likerIds: [],
-      },
-      3: {
-        id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
-        likerIds: [25],
-      }
-    },
-    users: {
-      11: {
-        id: 11,
-        username: "blue_macaw",
-        authoredChirpIds: [1, 3],
-        likedChirpIds: [1],       
-      },
-      25: {
-        id: 25,
-        username: "blue_toucan",
-        authoredChirpIds: [2],
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
-        likedChirpIds: [1,3], 
-      }
-    },
-  },
-  ui: {
-    loading: true/false
-  },
-  errors: {
-    login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
-  },
-  session: { currentUserId: 25 }
+    entities: {
+        users: {
+            1: {
+                id: 1,
+                username: 'Ana',
+                email: 'ana@gmail.com'
+            }
+
+            2: {
+                id: 2,
+                username: 'Bob',
+                email: 'bob@gmail.com'
+            }
+
+        }
+
+        projects: {
+            1: {
+                id: 1,
+                creator_id: 1,
+                title: 'Ana first rocket Design'
+                subtitle: 'Ana Space mission, bla bla bla'
+                category_id: 3, //(refer category 'Design & Tech')
+                location_id: 1, //(refer location 'New York')
+                funding_goal: 54321,
+                launch_date: 06/01/2022, //(optional could be null)
+                end_date: 05/01/2022
+            }
+
+            2: {
+                id: 2,
+                creator_id: 1,
+                title: 'Ana second rocket Design'
+                subtitle: 'Ana Mars mission, bla bla bla'
+                category_id: 3, //(refer category 'Design & Tech')
+                location_id: 1, //(refer location 'New York')
+                funding_goal: 65432,
+                launch_date: 07/01/2022, //(optional could be null)
+                end_date: 06/01/2022
+            }
+        }
+
+        rewards: {
+            1: {
+                id: 1,
+                project_id: 1,
+                title: 'Ana first rocket Reward',
+                pledge_amount: 500,
+                description: 'Rocket Ticket',
+                estimated_delivery: '06/01/2022',
+                shipping_option: 'online',
+                reward_quantity: 100,
+                time_limit: 04/01/2022
+            }
+        }
+
+        backs: {
+            1: {
+                id: 1,
+                backer_id: 3,
+                reward_id: 1,
+                pledge_back_amount: 500
+            }
+        }
+
+        categories: {
+
+            3: {
+                id: 3,
+                category_name: 'Design & Tech'
+            }
+        }
+
+        locations: {
+            1: {
+                id: 1,
+                location: 'New York'
+            }
+        }
+
+        ui: {
+            loading: true/false
+        }
+
+        errors: {
+            login: ['Incorrect username/password combination'],
+        }
+
+        session: {
+            current_user_id: 1
+        }
+    }
 }
