@@ -5,7 +5,9 @@ Components as follows:
 *** NavBar
 *** (main component here)
 *** Footer
+
 The following routes, define in App, will render components between NavBar and Footer.
+
 * /
 ** homepage
 
