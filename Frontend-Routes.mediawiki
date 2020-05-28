@@ -1,0 +1,14 @@
+* Root
+** App
+*** NavBar
+*** (main component here)
+*** Footer
+The following routes, define in App, will render components between NavBar and Footer.
+* /
+** homepage
+* /login
+** sessionForm
+*/signup
+** sessionForm
+
+
