@@ -32,7 +32,6 @@ Sample State below
                 funding_goal: 54321,
                 launch_date: 06/01/2022, //(optional could be null)
                 end_date: 05/01/2022
-                backers_id: [3, 5, 101 ....]
 
             }
 
@@ -46,7 +45,6 @@ Sample State below
                 funding_goal: 65432,
                 launch_date: 07/01/2022, //(optional could be null)
                 end_date: 06/01/2022
-                backers_id: [11, 25, 32 ....]
             }
         },
 
@@ -61,15 +59,7 @@ Sample State below
                 shipping_option: 'online',
                 reward_quantity: 100,
                 time_limit: 04/01/2022
-            }
-        },
-
-        backs: {
-            1: {
-                id: 1,
-                backer_id: 3,
-                reward_id: 1,
-                pledge_back_amount: 500
+   is this ok? ****backer_ids: [[32,100], [5,100], [21,50] ....] (return an array of [backers.id, pledge amount])
             }
         },
 
