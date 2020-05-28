@@ -21,10 +21,10 @@
 * DELETE /api/projects/:user_id/:project_id/rewards/:reward_id (user updates his/her own project reward)
 ### backers
 * GET /api/projects/:user_id/:backer_id (render all backed projects for user(backer))
-### categories (for search features, but I might use AJAX here so this is not really necessary)
+### categories (for discover features, but I might just change discover to projects later)
 * GET /api/discover/categories (render all categories)
 * GET /api/discover/categories/:category_id (render a category by id then render every projects from this category)
-### loactions (for search features, but I might use AJAX here so this is not really necessary)
+### loactions (for discover features, but I might just change discover to projects later)
 * GET /api/discover/locations (render all locations)
 * GET /api/discover/locations/:location_id (render a category by id then render every projects from this location)
 
