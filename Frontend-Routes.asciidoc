@@ -10,6 +10,8 @@ The following routes, define in App, will render components between NavBar and F
 
 * /
 ** homepage
+ 
+
 
 * /login
 ** sessionForm
