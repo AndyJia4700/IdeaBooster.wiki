@@ -7,7 +7,7 @@
 * POST /api/session (log in)
 * DELETE /api/session (log out)
 ### projects (without log in)
-* GET /api/projects (render projects index for the homepage)
+* GET /api/projects (render all projects index)
 * GET /api/projects/:project_id (render details of each projects by id)
 ### projects (with log in, creator mode located in user's profile) => (after successful post/patch/delete, save url to /api/projects)
 * POST /api/projects/:user_id (user creates a project) 
