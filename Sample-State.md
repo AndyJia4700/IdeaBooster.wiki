@@ -32,6 +32,8 @@ Sample State below
                 funding_goal: 54321,
                 launch_date: 06/01/2022, //(optional could be null)
                 end_date: 05/01/2022
+                backers_id: [3, 5, 101 ....]
+
             }
 
             2: {
@@ -44,6 +46,7 @@ Sample State below
                 funding_goal: 65432,
                 launch_date: 07/01/2022, //(optional could be null)
                 end_date: 06/01/2022
+                backers_id: [11, 25, 32 ....]
             }
         },
 
