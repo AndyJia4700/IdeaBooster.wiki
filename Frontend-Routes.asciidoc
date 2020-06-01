@@ -21,6 +21,15 @@ The following routes, define in App, will render components between NavBar and F
 
 * /projects
 ** ProjectIndex
+* /projects/categories
+** ProjectIndex(sub:CategoryIndex)
+* /projects/locations
+** ProjectIndex(sub:LocationIndex)
+
+* /projects/categories/:category_id
+** CategoryShow ?????
+
+
 * /projects/:project_id
 ** ProjectShow
 
@@ -35,10 +44,7 @@ The following routes, define in App, will render components between NavBar and F
 * /projects/:user_id/:backer_id
 ** UserShow
 
-* /projects/categories
-** ProjectIndex
-* /projects/categories/:category_id
-** CategoryShow
+
 
 
 
