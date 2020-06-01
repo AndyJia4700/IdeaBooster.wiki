@@ -24,25 +24,19 @@ The following routes, define in App, will render components between NavBar and F
 * /projects/:project_id
 ** ProjectShow
 
-* /projects/new 
+* /projects/new
 ** ProjectForm
-* /projects/:user_id/new
-** ProjectForm
-* /projects/:user_id/:project_id/edit
+* /projects/:project_id/edit
 ** ProjectForm
 
-* /projects/:project_id/rewards
-** RewardIndex / RewardShow (plan only do one reward for each project)
-* /projects/:user_id/:project_id/rewards/new
-** RewardForm
-* /projects/:user_id/:project_id/rewards/edit
+* /projects/:project_id/rewards/edit
 ** RewardForm
 
 * /projects/:user_id/:backer_id
-** BackerIndex
+** UserShow
 
 * /projects/categories
-** CategoryIndex
+** ProjectIndex
 * /projects/categories/:category_id
 ** CategoryShow
 
