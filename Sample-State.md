@@ -58,8 +58,8 @@ Sample State below
                 estimated_delivery: '06/01/2022',
                 shipping_option: 'online',
                 reward_quantity: 100,
-                time_limit: 04/01/2022
-   is this ok? ****backer_ids: [[32,100], [5,100], [21,50] ....] (return an array of [backers.id, pledge amount])
+                time_limit: 04/01/2022, 
+                backer_ids: [[32,100], [5,100], [21,50]
             }
         },
 
